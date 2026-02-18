@@ -1,0 +1,1004 @@
+Tumor_Type,Location,Genetic_Marker,Tumor_Size_mm,Age_At_Diagnosis,Growth_Rate,Inflammation_Score,Vascular_Invasion_Score
+MALIGNANT, Prostate , tp53 ,10.0 mm,30.0 years,2,2,0.5
+benign, Lung ,BRCA1 ,40.0 mm,40.0 years,1,5,1
+benign, Skin , tp53 ,30.0 mm,60.0 years,,3,0.6
+benign, Prostate ,none,10.0 mm,20.0 years,3,4,1
+MALIGNANT, Lung ,BRCA1 ,40.0 mm,70.0 years,3,,0.6
+benign, Skin ,BRCA2,10.0 mm,30.0 years,2,1,0.3
+BENIGN, Breast ,BRCA1 ,50.0 mm,30.0 years,4,7,1.4
+malignant, Prostate ,none,10.0 mm,40.0 years,5,1,0.4
+MALIGNANT, Lung ,none,10.0 mm,50.0 years,1,,1.7
+malignant, Skin , tp53 ,30.0 mm,70.0 years,4,3,0.4
+benign, Prostate , tp53 ,20.0 mm,40.0 years,2,3,0.7
+malignant, Lung , tp53 ,20.0 mm,90.0 years,3,4,1.4
+pre-malignant, Prostate , tp53 ,70.0 mm,50.0 years,3,4,0.7
+BENIGN, Breast , tp53 ,90.0 mm,40.0 years,1,2,0.1
+MALIGNANT, Lung , tp53 ,20.0 mm,90.0 years,4,3,0.4
+BENIGN, Skin ,BRCA1 ,30.0 mm,30.0 years,4,5,0.9
+malignant, Prostate ,BRCA1 ,10.0 mm,100.0 years,7,3,1.4
+BENIGN, Breast ,BRCA2,20.0 mm,50.0 years,3,2,0.6
+MALIGNANT, Prostate ,none,20.0 mm,40.0 years,1,,0.7
+malignant, Lung ,BRCA1 ,10.0 mm,80.0 years,4,6,1.3
+benign, Lung ,none,10.0 mm,40.0 years,1,3,0.5
+benign, Prostate ,none,20.0 mm,40.0 years,5,5,0.5
+MALIGNANT, Skin ,BRCA1 ,40.0 mm,30.0 years,5,2,0.2
+BENIGN, Breast ,BRCA1 ,20.0 mm,30.0 years,3,4,0.8
+BENIGN, Lung ,BRCA1 ,50.0 mm,80.0 years,5,3,0.9
+BENIGN, Breast ,BRCA1 ,40.0 mm,50.0 years,5,3,0.9
+malignant, Lung ,none,130.0 mm,40.0 years,2,4,0.8
+benign, Prostate ,none,20.0 mm,90.0 years,2,2,0.5
+BENIGN, Lung , tp53 ,20.0 mm,70.0 years,4,2,0.2
+BENIGN, Breast ,BRCA1 ,10.0 mm,90.0 years,2,3,0.7
+malignant, Breast , tp53 ,30.0 mm,50.0 years,4,3,1
+malignant, Skin ,BRCA1 ,10.0 mm,30.0 years,,,1.5
+pre-malignant, Prostate ,BRCA1 ,40.0 mm,20.0 years,2,6,0.7
+benign, Prostate ,none,10.0 mm,40.0 years,3,5,0.9
+BENIGN, Prostate ,none,10.0 mm,70.0 years,3,2,0.6
+malignant, Lung ,BRCA2,10.0 mm,40.0 years,1,2,0.5
+MALIGNANT, Breast ,BRCA1 ,20.0 mm,30.0 years,1,2,0.1
+benign, Prostate ,BRCA2,10.0 mm,50.0 years,2,3,0.2
+benign, Lung , tp53 ,10.0 mm,50.0 years,0,4,1.3
+malignant, Breast , tp53 ,30.0 mm,40.0 years,6,2,0.5
+BENIGN, Lung ,none,60.0 mm,40.0 years,6,5,0.9
+BENIGN, Skin ,BRCA2,60.0 mm,40.0 years,4,1,0.1
+benign, Breast ,none,10.0 mm,30.0 years,4,5,1.8
+BENIGN, Skin ,BRCA1 ,20.0 mm,60.0 years,6,2,0.2
+MALIGNANT, Breast , tp53 ,20.0 mm,40.0 years,5,2,1
+malignant, Skin ,BRCA2,20.0 mm,30.0 years,2,5,0.8
+BENIGN, Lung ,BRCA2,40.0 mm,30.0 years,3,11,0.6
+BENIGN, Skin ,BRCA1 ,10.0 mm,30.0 years,2,2,0.6
+MALIGNANT, Lung ,none,10.0 mm,50.0 years,,2,0.2
+malignant, Breast ,none,30.0 mm,30.0 years,1,6,1.8
+malignant, Lung ,BRCA2,10.0 mm,60.0 years,1,2,0.4
+malignant, Prostate ,BRCA2,10.0 mm,50.0 years,4,6,0.3
+malignant, Lung ,none,50.0 mm,70.0 years,3,2,0.5
+benign, Prostate ,BRCA2,40.0 mm,30.0 years,3,3,1.2
+benign, Skin ,none,10.0 mm,40.0 years,1,1,0.4
+PRE-MALIGNANT, Prostate ,BRCA1 ,10.0 mm,30.0 years,,3,1.3
+pre-malignant, Breast ,BRCA1 ,30.0 mm,60.0 years,3,10,2.1
+benign, Prostate ,none,10.0 mm,50.0 years,1,4,0.2
+benign, Breast ,none,30.0 mm,90.0 years,4,6,1.9
+MALIGNANT, Lung , tp53 ,20.0 mm,90.0 years,2,6,1
+BENIGN, Prostate ,BRCA1 ,40.0 mm,50.0 years,2,2,0.3
+BENIGN, Prostate ,BRCA2,20.0 mm,40.0 years,1,9,1.3
+BENIGN, Prostate ,BRCA1 ,30.0 mm,60.0 years,1,2,0.4
+malignant, Breast , tp53 ,20.0 mm,40.0 years,6,3,0.9
+benign, Breast ,BRCA1 ,70.0 mm,30.0 years,1,3,0.3
+malignant, Skin ,BRCA1 ,20.0 mm,30.0 years,5,2,0.5
+MALIGNANT, Breast ,BRCA1 ,40.0 mm,70.0 years,1,4,0.4
+malignant, Prostate ,BRCA1 ,20.0 mm,40.0 years,3,6,1.1
+malignant, Skin , tp53 ,20.0 mm,30.0 years,2,2,0.2
+BENIGN, Lung ,BRCA2,20.0 mm,60.0 years,2,4,0.8
+BENIGN, Lung , tp53 ,20.0 mm,60.0 years,4,5,1
+benign, Breast ,BRCA2,10.0 mm,40.0 years,3,,1.2
+malignant, Prostate ,BRCA2,10.0 mm,40.0 years,2,5,0.5
+malignant, Lung ,BRCA1 ,30.0 mm,60.0 years,4,5,0
+BENIGN, Skin ,BRCA2,10.0 mm,40.0 years,1,1,0.5
+BENIGN, Lung , tp53 ,10.0 mm,30.0 years,2,2,0.3
+MALIGNANT, Prostate ,BRCA2,10.0 mm,40.0 years,3,4,1.3
+benign, Skin ,BRCA2,10.0 mm,40.0 years,2,4,1.3
+benign, Lung ,none,20.0 mm,30.0 years,2,2,0.6
+BENIGN, Lung ,BRCA1 ,20.0 mm,30.0 years,3,7,2
+MALIGNANT, Prostate , tp53 ,10.0 mm,60.0 years,6,2,0.4
+BENIGN, Lung ,BRCA1 ,50.0 mm,70.0 years,5,6,1.2
+BENIGN, Breast ,BRCA2,20.0 mm,150.0 years,3,4,0.3
+malignant, Prostate ,none,10.0 mm,50.0 years,2,2,0.5
+PRE-MALIGNANT, Prostate ,none,10.0 mm,30.0 years,1,1,0.2
+benign, Skin ,BRCA2,20.0 mm,40.0 years,2,4,0.8
+BENIGN, Lung , tp53 ,20.0 mm,30.0 years,0,10,0.4
+MALIGNANT, Lung ,BRCA1 ,40.0 mm,30.0 years,5,2,0
+benign, Skin ,none,40.0 mm,80.0 years,1,2,0.5
+BENIGN, Lung ,BRCA2,40.0 mm,50.0 years,2,1,0.3
+BENIGN, Lung ,none,50.0 mm,60.0 years,2,1,0.2
+BENIGN, Prostate ,none,40.0 mm,50.0 years,4,3,0.5
+MALIGNANT, Skin ,BRCA1 ,10.0 mm,40.0 years,4,2,0.4
+malignant, Skin ,BRCA2,40.0 mm,50.0 years,7,3,0.5
+BENIGN, Breast ,BRCA2,30.0 mm,40.0 years,1,5,0.2
+BENIGN, Skin ,BRCA1 ,10.0 mm,80.0 years,1,4,1.1
+BENIGN, Lung , tp53 ,20.0 mm,20.0 years,7,5,0.9
+benign, Lung ,none,10.0 mm,60.0 years,2,3,0.1
+MALIGNANT, Skin , tp53 ,30.0 mm,40.0 years,,4,0.9
+MALIGNANT, Breast , tp53 ,40.0 mm,40.0 years,1,3,0.4
+benign, Prostate ,none,10.0 mm,20.0 years,4,4,0.4
+BENIGN, Skin ,BRCA2,30.0 mm,80.0 years,0,4,0.6
+malignant, Prostate ,BRCA1 ,70.0 mm,30.0 years,4,2,0.5
+benign, Breast , tp53 ,10.0 mm,60.0 years,3,2,0
+malignant, Breast , tp53 ,20.0 mm,30.0 years,2,10,1.2
+benign, Prostate ,none,30.0 mm,40.0 years,,2,0.6
+benign, Prostate ,BRCA2,20.0 mm,50.0 years,6,,0.3
+BENIGN, Lung ,none,10.0 mm,40.0 years,5,2,0.6
+benign, Skin , tp53 ,10.0 mm,60.0 years,1,5,0.5
+BENIGN, Prostate ,none,10.0 mm,90.0 years,,5,0.9
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,40.0 years,2,4,1.5
+pre-malignant, Skin ,BRCA1 ,40.0 mm,50.0 years,1,5,1
+MALIGNANT, Skin ,none,20.0 mm,40.0 years,3,8,1
+pre-malignant, Breast ,none,30.0 mm,40.0 years,4,8,0.5
+BENIGN, Breast ,none,60.0 mm,40.0 years,5,8,0.7
+MALIGNANT, Breast ,none,20.0 mm,30.0 years,1,5,0.8
+malignant, Prostate , tp53 ,40.0 mm,60.0 years,5,2,0.2
+benign, Skin ,BRCA2,10.0 mm,70.0 years,4,,0.9
+malignant, Prostate , tp53 ,10.0 mm,50.0 years,3,1,0.6
+malignant, Prostate ,none,20.0 mm,60.0 years,3,4,1.1
+MALIGNANT, Skin , tp53 ,10.0 mm,30.0 years,2,2,0.2
+MALIGNANT, Skin ,none,20.0 mm,70.0 years,2,2,0.4
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,60.0 years,2,5,1.1
+benign, Lung ,BRCA2,30.0 mm,70.0 years,2,9,2.3
+malignant, Lung ,BRCA1 ,30.0 mm,70.0 years,4,4,0.6
+malignant, Prostate , tp53 ,10.0 mm,40.0 years,3,1,0.2
+BENIGN, Breast , tp53 ,80.0 mm,60.0 years,2,2,0.3
+benign, Skin ,BRCA1 ,60.0 mm,40.0 years,1,3,0.7
+BENIGN, Breast ,BRCA2,10.0 mm,30.0 years,4,4,0.7
+MALIGNANT, Breast ,BRCA2,20.0 mm,30.0 years,,1,0.3
+benign, Breast , tp53 ,10.0 mm,70.0 years,3,2,0.5
+MALIGNANT, Lung ,BRCA1 ,50.0 mm,60.0 years,5,1,0.1
+malignant, Lung ,BRCA2,20.0 mm,40.0 years,3,5,1.3
+pre-malignant, Prostate ,BRCA1 ,30.0 mm,110.0 years,2,10,2.1
+PRE-MALIGNANT, Skin ,BRCA2,20.0 mm,40.0 years,1,2,0.2
+benign, Skin , tp53 ,50.0 mm,100.0 years,1,6,0.6
+benign, Skin ,none,30.0 mm,40.0 years,6,3,0.4
+MALIGNANT, Prostate , tp53 ,40.0 mm,50.0 years,5,3,0.6
+BENIGN, Skin , tp53 ,30.0 mm,40.0 years,1,6,0.7
+BENIGN, Prostate , tp53 ,30.0 mm,60.0 years,2,2,0.1
+malignant, Skin ,BRCA1 ,10.0 mm,30.0 years,5,2,0.3
+benign, Breast ,BRCA1 ,10.0 mm,50.0 years,2,2,0.6
+benign, Lung ,BRCA2,20.0 mm,60.0 years,5,2,0.6
+BENIGN, Skin ,BRCA2,20.0 mm,40.0 years,5,1,0.3
+BENIGN, Prostate ,none,50.0 mm,40.0 years,0,7,1.4
+BENIGN, Skin ,none,10.0 mm,70.0 years,2,2,0.3
+BENIGN, Skin ,BRCA1 ,30.0 mm,30.0 years,2,1,0.1
+MALIGNANT, Skin ,BRCA1 ,30.0 mm,100.0 years,1,3,0.7
+MALIGNANT, Skin , tp53 ,40.0 mm,40.0 years,3,2,0.3
+BENIGN, Prostate ,BRCA1 ,40.0 mm,30.0 years,4,5,1.5
+MALIGNANT, Skin ,none,40.0 mm,70.0 years,5,3,0
+malignant, Lung , tp53 ,30.0 mm,40.0 years,2,1,0.3
+BENIGN, Skin ,none,20.0 mm,30.0 years,6,5,0.3
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,40.0 years,2,1,0.4
+PRE-MALIGNANT, Prostate ,BRCA2,40.0 mm,20.0 years,1,3,0.7
+malignant, Breast ,BRCA2,20.0 mm,60.0 years,2,3,1.4
+malignant, Breast ,none,20.0 mm,20.0 years,4,3,0.6
+benign, Lung ,BRCA2,40.0 mm,60.0 years,1,6,1
+MALIGNANT, Prostate ,BRCA1 ,70.0 mm,40.0 years,6,4,1.1
+MALIGNANT, Skin , tp53 ,20.0 mm,50.0 years,6,3,0.5
+MALIGNANT, Lung ,none,10.0 mm,70.0 years,3,3,1.2
+MALIGNANT, Prostate ,none,40.0 mm,80.0 years,1,5,1.9
+BENIGN, Breast ,none,20.0 mm,50.0 years,0,6,0.7
+malignant, Prostate ,none,10.0 mm,70.0 years,4,4,0.9
+MALIGNANT, Lung ,BRCA2,10.0 mm,40.0 years,4,10,0.2
+benign, Prostate ,BRCA2,50.0 mm,30.0 years,5,3,0.9
+BENIGN, Breast ,none,60.0 mm,70.0 years,3,9,0.5
+benign, Lung ,none,20.0 mm,60.0 years,3,4,1.1
+malignant, Lung ,none,20.0 mm,30.0 years,1,4,0.6
+benign, Skin ,none,30.0 mm,50.0 years,1,1,0.2
+MALIGNANT, Skin ,none,20.0 mm,50.0 years,3,2,0.6
+pre-malignant, Breast ,none,10.0 mm,70.0 years,3,1,0.4
+malignant, Skin , tp53 ,70.0 mm,40.0 years,3,6,0.5
+BENIGN, Breast , tp53 ,40.0 mm,40.0 years,4,1,0.2
+malignant, Prostate ,none,10.0 mm,20.0 years,1,7,2
+MALIGNANT, Prostate ,BRCA2,30.0 mm,120.0 years,1,4,0.7
+malignant, Prostate ,BRCA1 ,10.0 mm,50.0 years,3,7,2
+malignant, Skin ,none,10.0 mm,40.0 years,5,1,0.3
+benign, Prostate ,none,10.0 mm,50.0 years,3,4,1.5
+BENIGN, Skin ,BRCA2,10.0 mm,30.0 years,1,3,0.3
+MALIGNANT, Breast ,BRCA2,30.0 mm,40.0 years,2,4,0.3
+benign, Skin ,none,30.0 mm,90.0 years,1,8,1.1
+malignant, Skin ,BRCA2,60.0 mm,50.0 years,4,7,1.5
+MALIGNANT, Prostate ,BRCA1 ,30.0 mm,60.0 years,3,2,0.5
+BENIGN, Lung , tp53 ,20.0 mm,40.0 years,,4,0.8
+BENIGN, Prostate ,BRCA1 ,70.0 mm,20.0 years,5,5,0.7
+benign, Prostate , tp53 ,10.0 mm,40.0 years,2,3,0.9
+benign, Skin , tp53 ,20.0 mm,30.0 years,1,5,1.4
+malignant, Breast ,BRCA1 ,40.0 mm,70.0 years,,2,0.7
+PRE-MALIGNANT, Lung ,none,10.0 mm,40.0 years,4,2,0.4
+pre-malignant, Breast , tp53 ,20.0 mm,50.0 years,5,7,0
+BENIGN, Breast , tp53 ,40.0 mm,30.0 years,4,5,1.5
+malignant, Lung ,BRCA1 ,30.0 mm,40.0 years,6,1,0.1
+benign, Lung ,BRCA2,20.0 mm,50.0 years,2,,0.3
+BENIGN, Skin ,BRCA2,20.0 mm,50.0 years,0,4,0.8
+BENIGN, Prostate , tp53 ,50.0 mm,90.0 years,1,6,0.5
+malignant, Prostate ,BRCA1 ,40.0 mm,50.0 years,1,,0.1
+pre-malignant, Skin ,BRCA1 ,10.0 mm,30.0 years,3,2,0.3
+malignant, Skin ,BRCA1 ,10.0 mm,30.0 years,5,1,0.3
+benign, Lung ,none,10.0 mm,30.0 years,5,2,0.2
+malignant, Lung ,none,20.0 mm,80.0 years,3,4,0.9
+malignant, Skin ,BRCA1 ,20.0 mm,60.0 years,6,1,0
+BENIGN, Skin , tp53 ,10.0 mm,30.0 years,,5,1.5
+BENIGN, Skin ,none,10.0 mm,130.0 years,3,7,1.2
+benign, Breast ,BRCA1 ,70.0 mm,60.0 years,,8,2.3
+malignant, Prostate ,none,20.0 mm,60.0 years,5,2,0.7
+benign, Skin ,none,10.0 mm,70.0 years,1,1,0.1
+MALIGNANT, Lung ,none,10.0 mm,30.0 years,1,2,0.7
+MALIGNANT, Breast ,BRCA2,10.0 mm,130.0 years,4,5,0.8
+BENIGN, Breast , tp53 ,10.0 mm,50.0 years,4,2,0.3
+malignant, Prostate ,none,20.0 mm,20.0 years,0,4,0.9
+malignant, Prostate ,BRCA1 ,10.0 mm,20.0 years,4,5,0.9
+MALIGNANT, Prostate ,BRCA2,50.0 mm,50.0 years,3,2,0.4
+malignant, Lung , tp53 ,10.0 mm,30.0 years,1,3,0.8
+PRE-MALIGNANT, Breast ,BRCA2,20.0 mm,40.0 years,,6,1.2
+benign, Prostate ,none,10.0 mm,60.0 years,5,3,1
+MALIGNANT, Lung ,BRCA2,10.0 mm,50.0 years,4,2,0.3
+MALIGNANT, Breast , tp53 ,30.0 mm,30.0 years,1,7,0.6
+PRE-MALIGNANT, Lung ,BRCA1 ,50.0 mm,50.0 years,,2,0.3
+PRE-MALIGNANT, Lung ,BRCA1 ,10.0 mm,50.0 years,4,6,1.5
+MALIGNANT, Lung ,BRCA1 ,60.0 mm,50.0 years,1,3,0.5
+benign, Breast ,BRCA2,20.0 mm,50.0 years,4,2,0.4
+malignant, Breast ,none,10.0 mm,60.0 years,4,4,0.7
+benign, Prostate ,BRCA1 ,20.0 mm,70.0 years,5,4,0.9
+malignant, Prostate ,BRCA2,30.0 mm,60.0 years,,2,0.8
+BENIGN, Lung , tp53 ,70.0 mm,30.0 years,5,,0
+pre-malignant, Breast , tp53 ,10.0 mm,40.0 years,4,3,0.4
+MALIGNANT, Skin ,BRCA2,10.0 mm,30.0 years,3,9,1.8
+benign, Prostate , tp53 ,10.0 mm,30.0 years,5,8,3
+MALIGNANT, Prostate ,BRCA2,30.0 mm,50.0 years,1,3,0.5
+MALIGNANT, Lung , tp53 ,30.0 mm,50.0 years,2,3,0.2
+BENIGN, Skin ,BRCA1 ,20.0 mm,40.0 years,2,5,1.2
+PRE-MALIGNANT, Lung ,BRCA2,10.0 mm,60.0 years,4,,1.3
+BENIGN, Breast ,none,30.0 mm,40.0 years,2,3,0.5
+MALIGNANT, Breast ,none,20.0 mm,60.0 years,0,3,1
+MALIGNANT, Breast , tp53 ,10.0 mm,60.0 years,5,5,0.9
+BENIGN, Breast , tp53 ,10.0 mm,70.0 years,5,3,0.4
+benign, Prostate ,BRCA2,30.0 mm,30.0 years,5,4,0.6
+benign, Breast ,BRCA1 ,20.0 mm,30.0 years,1,1,0.6
+BENIGN, Skin ,BRCA2,10.0 mm,50.0 years,4,10,1.4
+BENIGN, Prostate , tp53 ,10.0 mm,50.0 years,3,2,0.2
+benign, Breast , tp53 ,30.0 mm,30.0 years,4,2,0.4
+malignant, Breast , tp53 ,30.0 mm,40.0 years,4,2,0.3
+pre-malignant, Prostate ,BRCA1 ,20.0 mm,70.0 years,4,5,1
+BENIGN, Lung ,BRCA2,30.0 mm,40.0 years,4,3,0.3
+benign, Breast , tp53 ,30.0 mm,50.0 years,3,,0.7
+MALIGNANT, Breast , tp53 ,40.0 mm,40.0 years,1,1,0.4
+benign, Lung ,BRCA1 ,20.0 mm,100.0 years,4,7,0.5
+malignant, Skin ,none,30.0 mm,40.0 years,5,7,1.6
+benign, Skin ,BRCA2,10.0 mm,50.0 years,,5,1.1
+BENIGN, Breast , tp53 ,10.0 mm,50.0 years,3,6,1.1
+benign, Lung ,BRCA1 ,20.0 mm,30.0 years,2,7,0.6
+malignant, Breast , tp53 ,10.0 mm,100.0 years,6,1,0.3
+MALIGNANT, Breast ,BRCA1 ,10.0 mm,50.0 years,4,4,0.3
+BENIGN, Skin , tp53 ,30.0 mm,60.0 years,3,4,1.3
+malignant, Breast ,none,10.0 mm,40.0 years,4,6,0.6
+BENIGN, Breast , tp53 ,20.0 mm,40.0 years,1,3,0
+PRE-MALIGNANT, Skin ,BRCA1 ,40.0 mm,90.0 years,1,5,1.9
+BENIGN, Prostate , tp53 ,10.0 mm,40.0 years,1,7,2.1
+BENIGN, Breast ,BRCA1 ,30.0 mm,40.0 years,,4,0.5
+BENIGN, Breast , tp53 ,50.0 mm,100.0 years,4,5,0
+malignant, Breast ,BRCA2,20.0 mm,50.0 years,,1,0.2
+pre-malignant, Lung ,none,30.0 mm,70.0 years,1,5,0.8
+MALIGNANT, Breast ,BRCA2,40.0 mm,50.0 years,1,7,1.7
+MALIGNANT, Prostate , tp53 ,10.0 mm,80.0 years,3,7,1.1
+pre-malignant, Breast ,none,10.0 mm,80.0 years,3,5,0.9
+PRE-MALIGNANT, Skin ,BRCA1 ,10.0 mm,80.0 years,4,,0.3
+MALIGNANT, Breast , tp53 ,30.0 mm,60.0 years,5,2,0
+BENIGN, Lung , tp53 ,10.0 mm,40.0 years,4,2,0.4
+malignant, Prostate ,BRCA1 ,40.0 mm,110.0 years,3,1,0.5
+BENIGN, Prostate ,none,10.0 mm,30.0 years,2,2,0.5
+benign, Breast ,BRCA1 ,10.0 mm,20.0 years,2,,0.9
+pre-malignant, Lung ,BRCA1 ,10.0 mm,40.0 years,,3,0.9
+PRE-MALIGNANT, Prostate ,none,80.0 mm,40.0 years,1,4,0.1
+MALIGNANT, Skin ,BRCA1 ,60.0 mm,40.0 years,3,1,0.3
+BENIGN, Lung ,BRCA2,10.0 mm,70.0 years,3,3,0.5
+malignant, Prostate ,BRCA1 ,10.0 mm,40.0 years,6,3,0.3
+benign, Lung ,BRCA2,10.0 mm,60.0 years,1,6,0.6
+benign, Skin ,BRCA1 ,20.0 mm,50.0 years,2,2,0.3
+BENIGN, Prostate , tp53 ,10.0 mm,30.0 years,2,4,0.4
+BENIGN, Breast ,none,10.0 mm,40.0 years,2,2,0.2
+malignant, Prostate , tp53 ,50.0 mm,40.0 years,2,2,0.2
+BENIGN, Lung ,BRCA2,10.0 mm,30.0 years,1,9,0.5
+benign, Prostate ,BRCA1 ,70.0 mm,40.0 years,1,3,1.3
+BENIGN, Prostate , tp53 ,50.0 mm,40.0 years,1,3,0.4
+malignant, Breast ,BRCA2,20.0 mm,40.0 years,6,2,0.4
+BENIGN, Lung ,none,10.0 mm,80.0 years,1,7,0.3
+pre-malignant, Lung , tp53 ,70.0 mm,40.0 years,2,4,1.2
+malignant, Lung , tp53 ,10.0 mm,90.0 years,1,2,0.4
+PRE-MALIGNANT, Breast ,BRCA2,40.0 mm,40.0 years,3,5,1.3
+benign, Lung , tp53 ,10.0 mm,50.0 years,1,4,0.5
+benign, Lung , tp53 ,50.0 mm,80.0 years,6,3,0
+BENIGN, Lung ,BRCA1 ,20.0 mm,40.0 years,4,3,0.7
+benign, Lung ,BRCA2,20.0 mm,50.0 years,2,3,0.7
+MALIGNANT, Prostate ,none,10.0 mm,50.0 years,4,4,0.8
+BENIGN, Lung ,BRCA2,20.0 mm,40.0 years,6,2,0.4
+benign, Breast ,BRCA1 ,20.0 mm,80.0 years,2,3,0.3
+BENIGN, Breast ,BRCA2,20.0 mm,30.0 years,2,,0.5
+BENIGN, Prostate ,BRCA2,40.0 mm,30.0 years,1,2,0.5
+benign, Skin ,BRCA1 ,60.0 mm,40.0 years,1,3,0.8
+benign, Lung , tp53 ,40.0 mm,80.0 years,3,,1.1
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,80.0 years,3,2,0
+malignant, Breast ,BRCA2,20.0 mm,40.0 years,1,7,1.3
+malignant, Lung ,BRCA1 ,30.0 mm,50.0 years,1,8,1.2
+malignant, Breast ,BRCA2,20.0 mm,40.0 years,5,2,0.5
+MALIGNANT, Breast ,BRCA2,40.0 mm,60.0 years,2,4,0.4
+BENIGN, Prostate ,BRCA2,40.0 mm,60.0 years,1,,0.2
+BENIGN, Lung ,none,80.0 mm,80.0 years,0,1,0.3
+BENIGN, Prostate , tp53 ,10.0 mm,50.0 years,6,8,0.7
+MALIGNANT, Prostate ,BRCA2,10.0 mm,20.0 years,5,3,0.8
+MALIGNANT, Prostate , tp53 ,50.0 mm,90.0 years,4,6,1.4
+MALIGNANT, Breast ,BRCA1 ,110.0 mm,50.0 years,2,2,0.2
+malignant, Lung ,BRCA2,10.0 mm,80.0 years,4,3,0.9
+benign, Prostate ,none,50.0 mm,30.0 years,6,5,1.5
+benign, Lung ,BRCA2,20.0 mm,50.0 years,5,3,0.5
+malignant, Breast ,BRCA2,30.0 mm,30.0 years,4,4,0.2
+BENIGN, Breast ,BRCA2,20.0 mm,40.0 years,3,1,0.4
+PRE-MALIGNANT, Skin ,BRCA1 ,30.0 mm,110.0 years,1,4,0.7
+PRE-MALIGNANT, Lung ,BRCA1 ,10.0 mm,50.0 years,3,2,0.3
+malignant, Lung ,BRCA2,30.0 mm,30.0 years,7,3,0.6
+benign, Skin , tp53 ,20.0 mm,60.0 years,4,5,1.1
+benign, Skin , tp53 ,10.0 mm,60.0 years,3,,0.7
+benign, Lung ,BRCA2,30.0 mm,40.0 years,1,2,0.3
+MALIGNANT, Skin ,none,40.0 mm,30.0 years,2,2,0.2
+BENIGN, Breast , tp53 ,10.0 mm,40.0 years,7,5,1.3
+malignant, Lung , tp53 ,20.0 mm,40.0 years,3,2,0.5
+BENIGN, Lung ,BRCA1 ,20.0 mm,70.0 years,7,14,2.2
+pre-malignant, Skin ,BRCA2,30.0 mm,60.0 years,3,1,0.6
+benign, Lung ,none,10.0 mm,40.0 years,0,6,0
+benign, Skin ,BRCA1 ,20.0 mm,30.0 years,3,4,0
+MALIGNANT, Skin ,BRCA1 ,40.0 mm,20.0 years,2,3,0.6
+benign, Lung ,BRCA1 ,20.0 mm,30.0 years,1,7,1.3
+benign, Skin ,none,50.0 mm,50.0 years,2,4,0.4
+BENIGN, Breast ,BRCA2,40.0 mm,70.0 years,1,5,0.8
+MALIGNANT, Prostate ,BRCA2,80.0 mm,40.0 years,3,3,0.8
+benign, Prostate ,BRCA1 ,30.0 mm,40.0 years,3,3,0.7
+benign, Skin , tp53 ,30.0 mm,100.0 years,3,5,1.5
+MALIGNANT, Lung ,BRCA2,10.0 mm,80.0 years,4,3,0.2
+malignant, Breast ,BRCA1 ,20.0 mm,40.0 years,3,5,1
+BENIGN, Lung ,BRCA2,30.0 mm,40.0 years,1,1,0.1
+pre-malignant, Prostate ,BRCA1 ,40.0 mm,40.0 years,0,6,0.4
+PRE-MALIGNANT, Lung ,none,10.0 mm,50.0 years,2,4,1.1
+malignant, Breast ,BRCA1 ,20.0 mm,60.0 years,3,1,0.3
+BENIGN, Prostate ,BRCA1 ,30.0 mm,80.0 years,2,7,1.5
+BENIGN, Skin ,none,30.0 mm,60.0 years,1,3,0.3
+PRE-MALIGNANT, Skin ,BRCA1 ,10.0 mm,30.0 years,1,5,1.3
+BENIGN, Breast ,none,70.0 mm,30.0 years,4,2,0.4
+BENIGN, Breast ,BRCA1 ,30.0 mm,40.0 years,7,3,0.6
+MALIGNANT, Prostate , tp53 ,10.0 mm,50.0 years,1,2,0.3
+MALIGNANT, Skin ,BRCA2,10.0 mm,30.0 years,3,2,0.8
+MALIGNANT, Skin ,none,20.0 mm,70.0 years,3,4,0.7
+BENIGN, Lung , tp53 ,10.0 mm,50.0 years,,2,0.6
+pre-malignant, Lung ,BRCA2,10.0 mm,20.0 years,2,3,0.5
+BENIGN, Lung ,none,30.0 mm,30.0 years,6,2,0.6
+pre-malignant, Lung ,BRCA2,60.0 mm,30.0 years,5,4,0.6
+MALIGNANT, Prostate , tp53 ,20.0 mm,40.0 years,1,4,1.1
+MALIGNANT, Lung ,none,10.0 mm,30.0 years,2,6,1.1
+MALIGNANT, Skin , tp53 ,20.0 mm,30.0 years,2,2,0.4
+benign, Prostate ,BRCA1 ,30.0 mm,30.0 years,6,4,1
+benign, Prostate ,none,30.0 mm,80.0 years,4,2,0.5
+MALIGNANT, Breast ,none,30.0 mm,30.0 years,2,1,0.4
+malignant, Breast ,BRCA2,10.0 mm,30.0 years,1,8,1.6
+BENIGN, Prostate , tp53 ,20.0 mm,30.0 years,1,4,0.3
+malignant, Breast , tp53 ,20.0 mm,40.0 years,4,,0.7
+malignant, Lung ,none,10.0 mm,90.0 years,5,2,0.4
+malignant, Skin ,BRCA2,30.0 mm,70.0 years,4,4,0.3
+benign, Lung ,none,40.0 mm,60.0 years,6,2,0.9
+benign, Breast ,BRCA2,40.0 mm,40.0 years,2,2,0.6
+MALIGNANT, Skin ,BRCA2,10.0 mm,60.0 years,2,3,1.1
+malignant, Lung , tp53 ,30.0 mm,30.0 years,4,6,1.3
+malignant, Prostate ,none,10.0 mm,30.0 years,3,5,1.1
+BENIGN, Skin ,none,10.0 mm,40.0 years,2,3,0.8
+MALIGNANT, Skin ,none,40.0 mm,50.0 years,1,5,1.9
+MALIGNANT, Lung , tp53 ,30.0 mm,40.0 years,2,4,1.1
+benign, Prostate ,BRCA1 ,10.0 mm,30.0 years,2,4,0.3
+pre-malignant, Skin ,BRCA1 ,30.0 mm,40.0 years,2,2,0.3
+BENIGN, Lung ,BRCA2,40.0 mm,30.0 years,3,2,0.3
+benign, Skin ,BRCA2,70.0 mm,70.0 years,1,7,0.7
+MALIGNANT, Skin ,none,10.0 mm,40.0 years,6,7,0.9
+BENIGN, Prostate , tp53 ,30.0 mm,80.0 years,1,4,0.1
+pre-malignant, Skin , tp53 ,20.0 mm,30.0 years,3,5,1.8
+MALIGNANT, Breast ,none,20.0 mm,60.0 years,2,3,0.2
+malignant, Breast ,BRCA1 ,10.0 mm,30.0 years,4,3,0.9
+benign, Lung ,BRCA1 ,10.0 mm,50.0 years,2,8,2
+benign, Breast ,BRCA2,10.0 mm,60.0 years,4,14,1.7
+BENIGN, Lung , tp53 ,30.0 mm,30.0 years,2,1,0.3
+MALIGNANT, Breast , tp53 ,70.0 mm,50.0 years,9,4,0.6
+MALIGNANT, Prostate ,BRCA1 ,20.0 mm,50.0 years,5,3,0.6
+BENIGN, Skin ,BRCA2,10.0 mm,30.0 years,3,4,0.9
+BENIGN, Prostate ,BRCA1 ,30.0 mm,80.0 years,1,4,0.8
+MALIGNANT, Skin ,none,110.0 mm,60.0 years,2,2,0.5
+malignant, Breast ,none,30.0 mm,20.0 years,3,3,0.2
+BENIGN, Prostate ,BRCA1 ,10.0 mm,40.0 years,8,3,0.3
+MALIGNANT, Prostate ,BRCA2,10.0 mm,40.0 years,4,7,2.3
+malignant, Skin ,BRCA2,30.0 mm,60.0 years,3,2,0.8
+benign, Lung , tp53 ,10.0 mm,60.0 years,2,4,0.7
+MALIGNANT, Prostate ,BRCA2,20.0 mm,50.0 years,3,3,0.6
+MALIGNANT, Prostate ,none,30.0 mm,60.0 years,3,8,1.5
+malignant, Lung , tp53 ,30.0 mm,50.0 years,3,2,0.7
+pre-malignant, Lung , tp53 ,10.0 mm,60.0 years,3,6,0.2
+BENIGN, Lung , tp53 ,10.0 mm,80.0 years,3,6,1.4
+MALIGNANT, Prostate ,BRCA2,20.0 mm,30.0 years,4,2,0.4
+BENIGN, Breast ,BRCA1 ,20.0 mm,50.0 years,2,2,0.3
+BENIGN, Skin ,BRCA2,20.0 mm,60.0 years,2,10,0.4
+MALIGNANT, Prostate ,none,20.0 mm,50.0 years,7,3,0.4
+benign, Skin ,BRCA1 ,10.0 mm,110.0 years,6,3,0.7
+malignant, Prostate ,BRCA1 ,10.0 mm,70.0 years,2,4,1.3
+pre-malignant, Prostate ,none,80.0 mm,40.0 years,3,2,0.1
+benign, Lung ,BRCA1 ,10.0 mm,30.0 years,6,14,2.3
+MALIGNANT, Skin ,none,50.0 mm,20.0 years,,5,1.1
+BENIGN, Lung ,none,10.0 mm,40.0 years,2,1,0
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,40.0 years,1,3,0.4
+MALIGNANT, Breast ,none,70.0 mm,30.0 years,3,6,1.2
+benign, Breast ,none,10.0 mm,40.0 years,2,1,0.1
+PRE-MALIGNANT, Lung ,BRCA2,10.0 mm,80.0 years,2,4,1.5
+malignant, Lung ,BRCA1 ,80.0 mm,30.0 years,2,3,0.8
+benign, Lung , tp53 ,20.0 mm,60.0 years,,10,2.4
+MALIGNANT, Lung ,none,10.0 mm,90.0 years,0,6,1.4
+PRE-MALIGNANT, Lung ,BRCA1 ,20.0 mm,70.0 years,1,3,0.9
+malignant, Prostate , tp53 ,10.0 mm,60.0 years,5,6,1.5
+PRE-MALIGNANT, Prostate ,BRCA1 ,80.0 mm,50.0 years,5,3,0.6
+malignant, Lung ,BRCA2,80.0 mm,40.0 years,2,5,0.8
+PRE-MALIGNANT, Breast ,BRCA2,10.0 mm,160.0 years,5,2,0.3
+benign, Lung ,BRCA2,50.0 mm,30.0 years,2,,1.3
+MALIGNANT, Prostate ,BRCA2,10.0 mm,80.0 years,2,3,0.7
+malignant, Breast ,none,10.0 mm,60.0 years,1,7,0.6
+PRE-MALIGNANT, Prostate ,BRCA2,20.0 mm,40.0 years,2,2,0.5
+benign, Lung ,BRCA1 ,10.0 mm,30.0 years,2,4,1
+benign, Breast , tp53 ,20.0 mm,30.0 years,1,3,0.3
+benign, Lung , tp53 ,30.0 mm,60.0 years,1,2,0.2
+benign, Skin ,BRCA2,20.0 mm,40.0 years,4,10,2.5
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,30.0 years,1,9,1.7
+BENIGN, Prostate , tp53 ,30.0 mm,60.0 years,4,2,0.4
+malignant, Lung , tp53 ,30.0 mm,30.0 years,2,5,1.5
+MALIGNANT, Lung ,none,20.0 mm,40.0 years,4,3,1.1
+benign, Lung ,BRCA1 ,50.0 mm,60.0 years,2,1,0.3
+benign, Skin ,BRCA1 ,10.0 mm,50.0 years,1,6,0.6
+malignant, Lung , tp53 ,20.0 mm,50.0 years,4,,0.7
+benign, Breast ,BRCA2,10.0 mm,90.0 years,2,6,1.3
+MALIGNANT, Breast ,BRCA2,30.0 mm,60.0 years,2,8,2.4
+BENIGN, Skin ,none,40.0 mm,70.0 years,2,6,1.5
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,40.0 years,4,3,0.3
+MALIGNANT, Skin ,BRCA1 ,50.0 mm,30.0 years,2,4,0.7
+BENIGN, Skin ,BRCA1 ,20.0 mm,30.0 years,1,4,0.9
+benign, Lung , tp53 ,10.0 mm,80.0 years,1,3,0.7
+BENIGN, Prostate ,none,50.0 mm,50.0 years,2,4,0.8
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,90.0 years,2,7,1.3
+MALIGNANT, Prostate , tp53 ,10.0 mm,50.0 years,0,4,0.2
+pre-malignant, Breast ,BRCA1 ,30.0 mm,60.0 years,2,3,0.6
+malignant, Skin ,BRCA2,10.0 mm,40.0 years,4,6,1.6
+BENIGN, Breast ,BRCA2,10.0 mm,50.0 years,3,3,1
+BENIGN, Skin ,BRCA2,10.0 mm,50.0 years,2,11,0.1
+MALIGNANT, Prostate ,BRCA1 ,30.0 mm,30.0 years,2,3,0.7
+benign, Prostate ,BRCA1 ,10.0 mm,70.0 years,1,6,0.6
+benign, Breast , tp53 ,70.0 mm,20.0 years,1,2,0.3
+malignant, Prostate ,none,10.0 mm,40.0 years,2,,0.2
+MALIGNANT, Breast ,BRCA2,30.0 mm,50.0 years,5,5,1
+benign, Lung ,none,20.0 mm,40.0 years,2,2,0
+malignant, Breast ,none,10.0 mm,110.0 years,1,3,0.2
+MALIGNANT, Lung , tp53 ,70.0 mm,60.0 years,3,3,0.4
+benign, Skin ,none,10.0 mm,100.0 years,7,6,1
+BENIGN, Breast ,BRCA2,20.0 mm,60.0 years,0,2,0.4
+benign, Prostate ,none,10.0 mm,30.0 years,5,9,2.6
+malignant, Breast ,BRCA2,20.0 mm,20.0 years,2,6,1
+MALIGNANT, Skin , tp53 ,20.0 mm,30.0 years,4,3,0.7
+benign, Breast ,BRCA2,20.0 mm,40.0 years,6,2,0.6
+BENIGN, Lung ,BRCA2,10.0 mm,20.0 years,2,1,0.3
+benign, Skin ,none,30.0 mm,30.0 years,2,5,1.9
+BENIGN, Lung , tp53 ,30.0 mm,50.0 years,3,3,0.2
+benign, Lung ,BRCA1 ,70.0 mm,20.0 years,2,8,1.9
+BENIGN, Skin ,BRCA2,10.0 mm,50.0 years,2,4,0.9
+pre-malignant, Skin ,BRCA2,50.0 mm,50.0 years,4,2,0.2
+BENIGN, Prostate ,none,10.0 mm,40.0 years,3,7,2.1
+benign, Lung ,BRCA1 ,10.0 mm,20.0 years,4,3,0.4
+pre-malignant, Breast ,BRCA2,20.0 mm,70.0 years,0,2,0.1
+BENIGN, Skin ,BRCA2,20.0 mm,30.0 years,3,1,0.3
+BENIGN, Breast , tp53 ,30.0 mm,30.0 years,2,8,3
+benign, Prostate ,none,10.0 mm,50.0 years,2,1,0.6
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,30.0 years,4,4,0.4
+benign, Lung ,BRCA1 ,10.0 mm,40.0 years,5,4,0.2
+malignant, Prostate , tp53 ,20.0 mm,50.0 years,2,7,1.5
+BENIGN, Lung ,none,10.0 mm,60.0 years,3,3,0.1
+PRE-MALIGNANT, Prostate ,none,10.0 mm,80.0 years,2,2,0.1
+benign, Breast ,BRCA2,10.0 mm,40.0 years,4,4,0.9
+benign, Breast ,none,30.0 mm,40.0 years,1,9,2.7
+benign, Skin , tp53 ,10.0 mm,50.0 years,0,9,0.8
+malignant, Skin ,BRCA2,20.0 mm,60.0 years,6,5,0.6
+benign, Lung , tp53 ,20.0 mm,50.0 years,0,13,2.7
+benign, Lung , tp53 ,30.0 mm,40.0 years,2,4,0.5
+MALIGNANT, Skin , tp53 ,70.0 mm,30.0 years,0,5,0.4
+malignant, Prostate ,BRCA1 ,20.0 mm,40.0 years,1,7,1
+BENIGN, Lung ,BRCA2,10.0 mm,40.0 years,2,2,0.2
+malignant, Prostate ,none,50.0 mm,70.0 years,2,2,0.5
+pre-malignant, Prostate ,none,10.0 mm,40.0 years,2,1,0.1
+MALIGNANT, Lung ,BRCA1 ,40.0 mm,40.0 years,1,3,0.8
+benign, Breast ,BRCA1 ,40.0 mm,60.0 years,6,7,2
+benign, Breast ,none,100.0 mm,30.0 years,3,2,0.3
+BENIGN, Skin ,BRCA2,10.0 mm,80.0 years,4,1,0.2
+malignant, Skin ,none,10.0 mm,60.0 years,4,2,0.4
+pre-malignant, Lung ,BRCA2,30.0 mm,40.0 years,5,2,0.6
+BENIGN, Prostate ,none,20.0 mm,30.0 years,3,,0.4
+MALIGNANT, Lung , tp53 ,60.0 mm,50.0 years,1,3,1.1
+BENIGN, Lung ,none,10.0 mm,20.0 years,2,2,0.8
+benign, Breast ,none,30.0 mm,40.0 years,1,5,0.9
+benign, Skin ,BRCA2,10.0 mm,50.0 years,2,2,0.5
+BENIGN, Breast ,BRCA2,70.0 mm,30.0 years,1,2,0.4
+BENIGN, Breast , tp53 ,10.0 mm,20.0 years,3,7,1.5
+BENIGN, Prostate , tp53 ,50.0 mm,30.0 years,2,3,0.5
+benign, Lung ,BRCA2,60.0 mm,40.0 years,2,2,0.4
+MALIGNANT, Skin ,none,40.0 mm,60.0 years,3,2,0.6
+BENIGN, Breast ,none,30.0 mm,70.0 years,1,3,0.1
+PRE-MALIGNANT, Breast ,none,70.0 mm,60.0 years,1,5,1.2
+benign, Lung ,BRCA2,20.0 mm,100.0 years,3,6,0.3
+MALIGNANT, Breast , tp53 ,40.0 mm,50.0 years,2,3,0.6
+MALIGNANT, Skin , tp53 ,10.0 mm,40.0 years,4,3,0.5
+benign, Lung ,none,10.0 mm,30.0 years,3,4,0.4
+benign, Prostate , tp53 ,10.0 mm,30.0 years,4,1,0.2
+malignant, Prostate , tp53 ,60.0 mm,30.0 years,3,2,0.4
+MALIGNANT, Breast , tp53 ,90.0 mm,30.0 years,1,5,1.1
+BENIGN, Skin ,BRCA2,20.0 mm,60.0 years,1,9,1.8
+malignant, Prostate ,none,10.0 mm,130.0 years,3,3,1.2
+malignant, Skin , tp53 ,40.0 mm,30.0 years,5,4,1.5
+benign, Skin ,none,40.0 mm,30.0 years,2,3,0.4
+malignant, Lung ,BRCA1 ,30.0 mm,80.0 years,4,3,0.3
+PRE-MALIGNANT, Skin ,none,40.0 mm,40.0 years,2,2,0.7
+MALIGNANT, Skin ,BRCA2,30.0 mm,50.0 years,3,,1.4
+MALIGNANT, Prostate , tp53 ,40.0 mm,60.0 years,4,3,1.1
+malignant, Lung ,BRCA1 ,10.0 mm,30.0 years,1,5,0.2
+PRE-MALIGNANT, Breast , tp53 ,20.0 mm,40.0 years,3,3,0.1
+benign, Skin ,BRCA2,10.0 mm,60.0 years,,4,1.4
+MALIGNANT, Breast ,none,50.0 mm,50.0 years,6,1,0.3
+PRE-MALIGNANT, Skin ,BRCA2,20.0 mm,70.0 years,1,3,0.2
+MALIGNANT, Skin ,BRCA2,10.0 mm,40.0 years,2,2,0.6
+benign, Skin ,BRCA2,10.0 mm,30.0 years,3,8,1.5
+benign, Lung ,none,30.0 mm,30.0 years,2,4,1
+benign, Lung ,BRCA2,80.0 mm,20.0 years,2,6,1.1
+malignant, Breast ,BRCA2,20.0 mm,40.0 years,3,3,0.3
+MALIGNANT, Skin ,BRCA2,30.0 mm,40.0 years,4,4,1
+malignant, Breast ,BRCA2,40.0 mm,30.0 years,4,3,0.1
+malignant, Lung , tp53 ,10.0 mm,40.0 years,3,4,1.1
+pre-malignant, Lung ,BRCA2,20.0 mm,50.0 years,1,7,2.2
+BENIGN, Breast ,BRCA2,10.0 mm,60.0 years,4,2,0.5
+PRE-MALIGNANT, Lung , tp53 ,10.0 mm,90.0 years,2,6,2.6
+malignant, Breast ,none,10.0 mm,20.0 years,4,2,0.2
+pre-malignant, Prostate , tp53 ,20.0 mm,20.0 years,1,6,1.4
+malignant, Lung ,none,10.0 mm,50.0 years,2,4,0.5
+BENIGN, Lung ,BRCA2,10.0 mm,60.0 years,3,2,0.5
+benign, Skin ,BRCA1 ,70.0 mm,40.0 years,5,4,0.9
+BENIGN, Breast ,BRCA2,10.0 mm,60.0 years,7,4,0.6
+malignant, Breast ,BRCA1 ,50.0 mm,30.0 years,4,2,0.3
+malignant, Prostate ,BRCA2,10.0 mm,40.0 years,4,5,0.5
+benign, Breast ,BRCA1 ,30.0 mm,60.0 years,2,4,1.4
+malignant, Prostate ,BRCA1 ,10.0 mm,40.0 years,5,9,0.8
+benign, Skin ,none,20.0 mm,40.0 years,5,3,0.2
+malignant, Skin ,none,20.0 mm,20.0 years,4,3,1.2
+BENIGN, Skin ,BRCA2,10.0 mm,50.0 years,6,2,0.1
+malignant, Breast ,none,10.0 mm,60.0 years,6,3,0.8
+pre-malignant, Prostate ,none,80.0 mm,30.0 years,3,8,1.7
+benign, Prostate ,none,20.0 mm,30.0 years,5,2,0.3
+benign, Breast , tp53 ,20.0 mm,50.0 years,3,7,1.9
+benign, Prostate ,none,20.0 mm,70.0 years,2,9,0.9
+malignant, Prostate ,BRCA2,10.0 mm,30.0 years,5,3,0.7
+BENIGN, Breast ,none,20.0 mm,80.0 years,1,2,0.5
+BENIGN, Prostate , tp53 ,20.0 mm,30.0 years,1,5,0.7
+BENIGN, Breast , tp53 ,40.0 mm,60.0 years,2,13,5.1
+malignant, Lung ,BRCA1 ,10.0 mm,50.0 years,4,3,0.7
+BENIGN, Skin ,BRCA2,10.0 mm,40.0 years,5,4,0.4
+malignant, Skin , tp53 ,10.0 mm,70.0 years,4,4,1.6
+MALIGNANT, Breast ,BRCA1 ,20.0 mm,50.0 years,1,1,0.1
+pre-malignant, Breast , tp53 ,20.0 mm,30.0 years,6,6,1.5
+BENIGN, Lung ,BRCA2,60.0 mm,40.0 years,4,2,0.6
+BENIGN, Skin ,BRCA1 ,10.0 mm,40.0 years,2,5,0.9
+malignant, Skin ,none,20.0 mm,70.0 years,,2,0.4
+MALIGNANT, Lung ,none,10.0 mm,30.0 years,2,13,1.7
+MALIGNANT, Prostate , tp53 ,20.0 mm,30.0 years,2,3,0.5
+benign, Lung , tp53 ,30.0 mm,50.0 years,2,2,0.4
+MALIGNANT, Prostate , tp53 ,10.0 mm,40.0 years,1,2,0.9
+malignant, Lung ,BRCA1 ,10.0 mm,30.0 years,3,2,0.4
+MALIGNANT, Skin ,BRCA1 ,10.0 mm,30.0 years,3,4,0.7
+BENIGN, Skin ,BRCA1 ,10.0 mm,40.0 years,6,3,0.6
+BENIGN, Lung ,BRCA2,10.0 mm,40.0 years,1,4,0.8
+MALIGNANT, Skin ,BRCA2,10.0 mm,40.0 years,2,4,0.9
+benign, Breast ,BRCA1 ,70.0 mm,30.0 years,3,1,0
+MALIGNANT, Breast ,BRCA1 ,10.0 mm,40.0 years,3,15,2.6
+BENIGN, Lung ,BRCA1 ,10.0 mm,30.0 years,1,3,0.3
+malignant, Prostate ,BRCA1 ,10.0 mm,40.0 years,2,3,0.5
+benign, Lung ,none,20.0 mm,40.0 years,,3,1
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,70.0 years,4,5,0.5
+BENIGN, Skin ,none,40.0 mm,60.0 years,4,3,0.7
+benign, Prostate ,BRCA1 ,100.0 mm,50.0 years,2,4,1.7
+malignant, Prostate , tp53 ,10.0 mm,50.0 years,3,3,0.9
+malignant, Lung ,BRCA1 ,20.0 mm,90.0 years,,3,1
+benign, Breast ,BRCA2,10.0 mm,40.0 years,3,3,0.6
+malignant, Prostate ,BRCA1 ,10.0 mm,30.0 years,4,2,0.1
+malignant, Lung ,none,10.0 mm,30.0 years,2,1,0.1
+BENIGN, Prostate ,BRCA1 ,10.0 mm,50.0 years,4,5,1.3
+malignant, Lung ,none,10.0 mm,60.0 years,1,2,0.5
+benign, Breast , tp53 ,30.0 mm,40.0 years,3,3,0.3
+malignant, Breast ,BRCA2,40.0 mm,50.0 years,6,,1.8
+malignant, Prostate ,none,10.0 mm,50.0 years,3,6,0.7
+PRE-MALIGNANT, Prostate ,BRCA1 ,10.0 mm,60.0 years,5,7,0.9
+malignant, Lung ,BRCA2,30.0 mm,50.0 years,2,10,0.5
+BENIGN, Lung ,BRCA1 ,30.0 mm,80.0 years,3,4,0.6
+malignant, Skin ,BRCA2,10.0 mm,50.0 years,4,2,0.4
+BENIGN, Prostate ,BRCA1 ,50.0 mm,30.0 years,5,10,0.7
+malignant, Lung , tp53 ,30.0 mm,40.0 years,4,,0.2
+MALIGNANT, Lung , tp53 ,10.0 mm,60.0 years,3,4,1
+pre-malignant, Lung ,BRCA1 ,10.0 mm,30.0 years,4,2,0.5
+benign, Prostate ,none,10.0 mm,60.0 years,5,6,0.9
+benign, Skin ,BRCA2,70.0 mm,50.0 years,5,2,0.5
+BENIGN, Prostate ,BRCA2,30.0 mm,70.0 years,1,2,1
+malignant, Breast ,BRCA1 ,10.0 mm,30.0 years,,4,1.1
+malignant, Breast ,BRCA1 ,10.0 mm,30.0 years,4,2,0
+malignant, Lung ,none,20.0 mm,50.0 years,2,7,2
+MALIGNANT, Prostate , tp53 ,10.0 mm,50.0 years,3,3,0
+PRE-MALIGNANT, Lung ,none,10.0 mm,20.0 years,1,11,2.8
+malignant, Skin ,BRCA1 ,10.0 mm,40.0 years,4,2,0.4
+benign, Breast ,BRCA2,40.0 mm,50.0 years,5,7,1.7
+benign, Skin , tp53 ,40.0 mm,70.0 years,2,4,0.9
+MALIGNANT, Skin ,BRCA2,60.0 mm,80.0 years,0,3,0.5
+malignant, Breast ,BRCA1 ,50.0 mm,60.0 years,1,2,0.3
+BENIGN, Breast ,BRCA1 ,20.0 mm,40.0 years,6,6,0.9
+BENIGN, Skin ,BRCA2,20.0 mm,60.0 years,1,,0.4
+malignant, Lung ,none,30.0 mm,70.0 years,5,3,0.6
+BENIGN, Prostate ,BRCA2,20.0 mm,80.0 years,3,4,0.6
+benign, Skin ,BRCA1 ,50.0 mm,50.0 years,3,3,0.2
+BENIGN, Breast , tp53 ,10.0 mm,50.0 years,1,5,1.2
+malignant, Breast ,none,30.0 mm,30.0 years,2,7,1.2
+benign, Prostate ,BRCA1 ,80.0 mm,40.0 years,1,2,0.4
+benign, Lung ,none,30.0 mm,30.0 years,5,,0.6
+BENIGN, Breast , tp53 ,10.0 mm,110.0 years,6,6,1.4
+MALIGNANT, Lung ,none,40.0 mm,50.0 years,6,4,0.1
+pre-malignant, Breast ,none,20.0 mm,20.0 years,2,3,0.7
+PRE-MALIGNANT, Lung , tp53 ,10.0 mm,50.0 years,4,,0.5
+malignant, Breast ,BRCA1 ,10.0 mm,40.0 years,2,,0.3
+BENIGN, Skin ,BRCA1 ,20.0 mm,60.0 years,2,2,0.4
+benign, Prostate ,BRCA2,20.0 mm,30.0 years,3,5,1.5
+BENIGN, Prostate ,none,30.0 mm,50.0 years,0,8,0.5
+BENIGN, Skin , tp53 ,10.0 mm,40.0 years,3,9,1.6
+pre-malignant, Prostate ,BRCA1 ,10.0 mm,40.0 years,,2,0.5
+MALIGNANT, Lung ,BRCA1 ,30.0 mm,40.0 years,3,3,0.7
+benign, Breast ,BRCA2,20.0 mm,50.0 years,0,3,0.8
+pre-malignant, Breast ,none,10.0 mm,30.0 years,1,,4.2
+benign, Prostate ,BRCA2,10.0 mm,30.0 years,1,5,1.4
+MALIGNANT, Breast ,none,30.0 mm,20.0 years,3,3,0.8
+BENIGN, Skin ,BRCA2,20.0 mm,40.0 years,2,3,1
+benign, Breast ,BRCA1 ,10.0 mm,50.0 years,3,,0.8
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,60.0 years,5,8,2.5
+BENIGN, Skin ,BRCA1 ,10.0 mm,50.0 years,4,3,1
+BENIGN, Prostate ,BRCA2,10.0 mm,50.0 years,5,3,0.8
+benign, Lung ,none,50.0 mm,100.0 years,3,1,0.4
+PRE-MALIGNANT, Lung ,none,10.0 mm,30.0 years,3,2,0.3
+BENIGN, Prostate ,none,10.0 mm,50.0 years,,2,0.6
+MALIGNANT, Breast ,BRCA2,20.0 mm,30.0 years,4,10,4
+MALIGNANT, Breast ,BRCA2,20.0 mm,50.0 years,6,4,0
+PRE-MALIGNANT, Lung ,BRCA1 ,20.0 mm,70.0 years,2,2,0.1
+BENIGN, Lung ,none,10.0 mm,40.0 years,1,6,0
+malignant, Breast ,BRCA2,20.0 mm,30.0 years,2,3,0.5
+MALIGNANT, Breast ,BRCA1 ,20.0 mm,90.0 years,0,1,0.5
+MALIGNANT, Breast ,none,20.0 mm,50.0 years,7,6,1.4
+malignant, Lung , tp53 ,10.0 mm,30.0 years,7,3,0.2
+PRE-MALIGNANT, Lung ,none,10.0 mm,40.0 years,1,2,0.3
+benign, Lung ,BRCA1 ,10.0 mm,50.0 years,6,7,0.2
+benign, Skin ,BRCA1 ,20.0 mm,80.0 years,1,3,0.6
+malignant, Lung ,none,20.0 mm,40.0 years,5,5,1.3
+MALIGNANT, Prostate ,BRCA1 ,60.0 mm,60.0 years,5,5,0.9
+pre-malignant, Prostate ,none,20.0 mm,60.0 years,5,5,0.7
+MALIGNANT, Skin ,none,70.0 mm,30.0 years,4,3,0
+MALIGNANT, Skin ,BRCA1 ,10.0 mm,40.0 years,2,5,1.2
+BENIGN, Lung ,none,10.0 mm,40.0 years,3,3,0.2
+BENIGN, Breast , tp53 ,30.0 mm,30.0 years,4,4,1.6
+pre-malignant, Skin ,BRCA1 ,20.0 mm,50.0 years,2,1,0.2
+PRE-MALIGNANT, Skin , tp53 ,40.0 mm,70.0 years,2,2,0.6
+benign, Prostate ,BRCA2,10.0 mm,80.0 years,2,5,0.9
+BENIGN, Breast ,none,60.0 mm,60.0 years,2,7,2.6
+MALIGNANT, Skin ,BRCA1 ,20.0 mm,60.0 years,4,7,0.9
+benign, Prostate ,BRCA2,10.0 mm,80.0 years,3,7,1.4
+pre-malignant, Prostate ,BRCA1 ,30.0 mm,50.0 years,4,5,1.2
+benign, Breast , tp53 ,10.0 mm,30.0 years,0,10,0.8
+BENIGN, Prostate ,BRCA1 ,30.0 mm,130.0 years,4,3,0.7
+benign, Breast ,BRCA2,90.0 mm,30.0 years,5,3,0.3
+BENIGN, Lung , tp53 ,10.0 mm,50.0 years,2,,0.4
+benign, Breast ,none,40.0 mm,60.0 years,2,5,1
+benign, Breast ,BRCA1 ,30.0 mm,80.0 years,2,2,0.3
+benign, Skin ,BRCA2,20.0 mm,80.0 years,3,2,0.4
+pre-malignant, Breast ,BRCA2,90.0 mm,50.0 years,2,6,1.3
+pre-malignant, Lung , tp53 ,20.0 mm,30.0 years,1,4,1.5
+benign, Lung , tp53 ,10.0 mm,40.0 years,2,3,0.8
+malignant, Breast ,none,10.0 mm,80.0 years,2,4,0.9
+benign, Skin ,BRCA2,10.0 mm,60.0 years,3,3,0.7
+MALIGNANT, Lung ,BRCA2,10.0 mm,20.0 years,3,12,1.9
+benign, Prostate ,BRCA2,10.0 mm,60.0 years,2,1,0.1
+malignant, Lung ,BRCA1 ,20.0 mm,80.0 years,4,13,3.9
+benign, Skin ,BRCA2,20.0 mm,30.0 years,3,1,0.2
+benign, Breast ,none,10.0 mm,80.0 years,1,5,1.2
+benign, Breast ,none,20.0 mm,40.0 years,5,3,0.3
+malignant, Lung ,BRCA2,10.0 mm,40.0 years,6,3,0.8
+MALIGNANT, Skin , tp53 ,40.0 mm,30.0 years,3,7,1.5
+MALIGNANT, Lung ,BRCA1 ,20.0 mm,60.0 years,1,4,0.8
+BENIGN, Prostate ,BRCA1 ,10.0 mm,30.0 years,3,3,0.4
+MALIGNANT, Skin ,none,50.0 mm,40.0 years,3,15,1.9
+BENIGN, Skin , tp53 ,10.0 mm,40.0 years,3,6,1.7
+MALIGNANT, Lung ,BRCA2,20.0 mm,50.0 years,0,4,0.4
+benign, Prostate ,BRCA1 ,10.0 mm,30.0 years,4,5,2.2
+BENIGN, Skin ,none,20.0 mm,50.0 years,3,5,0.3
+malignant, Skin ,none,20.0 mm,60.0 years,3,6,1.2
+MALIGNANT, Prostate ,none,50.0 mm,50.0 years,2,3,1.2
+malignant, Skin ,BRCA2,40.0 mm,70.0 years,3,11,2.9
+benign, Skin , tp53 ,70.0 mm,50.0 years,2,5,0.6
+PRE-MALIGNANT, Lung ,BRCA2,40.0 mm,40.0 years,6,2,0.3
+malignant, Skin ,BRCA2,10.0 mm,30.0 years,4,,0.5
+PRE-MALIGNANT, Breast , tp53 ,50.0 mm,40.0 years,2,6,1.4
+MALIGNANT, Breast ,none,40.0 mm,80.0 years,2,6,1.2
+BENIGN, Prostate ,none,10.0 mm,40.0 years,1,6,1.4
+BENIGN, Lung ,none,10.0 mm,50.0 years,1,1,0.4
+BENIGN, Skin , tp53 ,10.0 mm,100.0 years,5,6,1.3
+benign, Lung , tp53 ,10.0 mm,40.0 years,2,7,1.4
+BENIGN, Skin ,BRCA1 ,10.0 mm,30.0 years,2,3,0.6
+BENIGN, Skin ,BRCA2,30.0 mm,60.0 years,7,5,1.3
+BENIGN, Skin ,BRCA2,10.0 mm,70.0 years,3,2,0.3
+MALIGNANT, Lung ,BRCA2,20.0 mm,40.0 years,4,3,0.3
+benign, Skin ,BRCA2,30.0 mm,30.0 years,1,,1.1
+BENIGN, Prostate ,none,10.0 mm,50.0 years,5,3,0
+BENIGN, Lung ,none,20.0 mm,40.0 years,6,2,0.8
+BENIGN, Breast ,none,10.0 mm,50.0 years,2,2,0.4
+benign, Lung ,BRCA2,10.0 mm,30.0 years,4,3,0.6
+BENIGN, Prostate , tp53 ,20.0 mm,40.0 years,4,3,1.3
+benign, Lung ,none,20.0 mm,70.0 years,4,2,0.3
+malignant, Breast ,BRCA1 ,10.0 mm,60.0 years,5,3,0.2
+malignant, Prostate ,none,40.0 mm,80.0 years,2,3,0.5
+pre-malignant, Lung ,BRCA2,30.0 mm,40.0 years,0,3,0.4
+benign, Skin ,BRCA2,40.0 mm,100.0 years,2,3,0.9
+BENIGN, Breast ,BRCA1 ,10.0 mm,30.0 years,3,4,0.5
+benign, Prostate ,none,10.0 mm,60.0 years,4,1,0.2
+MALIGNANT, Prostate , tp53 ,10.0 mm,90.0 years,2,,0.8
+benign, Breast , tp53 ,30.0 mm,60.0 years,2,10,2.3
+MALIGNANT, Prostate ,BRCA2,90.0 mm,20.0 years,2,,0.1
+benign, Skin ,BRCA1 ,20.0 mm,80.0 years,7,2,0.2
+benign, Lung ,BRCA1 ,20.0 mm,30.0 years,1,2,0.7
+BENIGN, Prostate ,none,10.0 mm,50.0 years,3,4,1.5
+pre-malignant, Lung , tp53 ,20.0 mm,30.0 years,2,6,1.2
+BENIGN, Lung ,BRCA2,20.0 mm,40.0 years,1,1,0.2
+pre-malignant, Prostate , tp53 ,30.0 mm,60.0 years,3,5,0
+BENIGN, Skin ,BRCA1 ,30.0 mm,30.0 years,4,3,0.7
+benign, Prostate ,BRCA1 ,10.0 mm,50.0 years,4,5,1.3
+BENIGN, Lung ,BRCA2,10.0 mm,30.0 years,2,2,0.3
+MALIGNANT, Skin ,none,110.0 mm,30.0 years,3,1,0.2
+malignant, Skin , tp53 ,10.0 mm,50.0 years,1,2,0.3
+MALIGNANT, Prostate , tp53 ,20.0 mm,30.0 years,3,4,0.3
+malignant, Lung ,none,20.0 mm,30.0 years,6,4,1.1
+malignant, Breast ,BRCA1 ,10.0 mm,40.0 years,3,,1.2
+MALIGNANT, Skin ,BRCA2,20.0 mm,80.0 years,2,3,0.5
+BENIGN, Skin , tp53 ,20.0 mm,30.0 years,,7,1.1
+malignant, Lung ,none,10.0 mm,20.0 years,,3,0.8
+BENIGN, Skin ,none,10.0 mm,30.0 years,5,2,0.3
+BENIGN, Lung ,none,10.0 mm,30.0 years,2,7,1.4
+MALIGNANT, Breast , tp53 ,30.0 mm,110.0 years,3,2,0.5
+benign, Breast ,none,10.0 mm,80.0 years,4,2,0.6
+malignant, Lung ,BRCA2,10.0 mm,50.0 years,1,,0.6
+MALIGNANT, Breast ,BRCA1 ,10.0 mm,30.0 years,3,2,0.5
+benign, Prostate ,BRCA2,50.0 mm,30.0 years,4,11,2.4
+benign, Prostate , tp53 ,40.0 mm,30.0 years,2,1,0.3
+benign, Lung , tp53 ,10.0 mm,40.0 years,4,5,0.9
+benign, Prostate ,BRCA2,30.0 mm,50.0 years,2,5,0
+PRE-MALIGNANT, Lung ,none,10.0 mm,50.0 years,2,7,0.7
+benign, Lung ,none,10.0 mm,40.0 years,,2,0.2
+benign, Breast ,BRCA2,40.0 mm,40.0 years,1,1,0.2
+BENIGN, Skin , tp53 ,20.0 mm,40.0 years,2,7,0.4
+BENIGN, Lung ,none,10.0 mm,50.0 years,1,6,1.1
+malignant, Breast , tp53 ,20.0 mm,30.0 years,2,3,0.7
+MALIGNANT, Skin ,BRCA2,70.0 mm,50.0 years,5,3,0.5
+MALIGNANT, Lung ,BRCA2,10.0 mm,60.0 years,3,3,1.1
+malignant, Prostate , tp53 ,10.0 mm,40.0 years,5,3,0.2
+BENIGN, Prostate ,BRCA1 ,20.0 mm,40.0 years,4,1,0
+benign, Breast , tp53 ,20.0 mm,30.0 years,3,2,0.5
+malignant, Breast ,BRCA1 ,10.0 mm,40.0 years,3,8,1
+benign, Skin ,BRCA2,70.0 mm,90.0 years,3,3,0.7
+malignant, Skin ,none,30.0 mm,30.0 years,4,1,0.2
+malignant, Breast ,BRCA1 ,10.0 mm,60.0 years,3,3,0.3
+malignant, Skin ,none,10.0 mm,60.0 years,1,12,4.3
+BENIGN, Lung ,BRCA2,10.0 mm,60.0 years,2,2,0.4
+malignant, Skin , tp53 ,10.0 mm,40.0 years,3,3,0.8
+MALIGNANT, Prostate , tp53 ,10.0 mm,40.0 years,6,6,2.6
+malignant, Prostate , tp53 ,10.0 mm,60.0 years,1,8,1.5
+benign, Lung , tp53 ,10.0 mm,30.0 years,3,3,0
+MALIGNANT, Skin ,BRCA1 ,80.0 mm,60.0 years,1,5,1
+benign, Lung ,BRCA2,10.0 mm,40.0 years,6,3,0.9
+MALIGNANT, Lung ,none,20.0 mm,50.0 years,2,3,0.8
+BENIGN, Prostate , tp53 ,10.0 mm,60.0 years,2,10,0.5
+BENIGN, Lung ,none,10.0 mm,70.0 years,1,2,0.5
+malignant, Breast ,none,10.0 mm,40.0 years,2,2,0.6
+PRE-MALIGNANT, Prostate ,BRCA2,20.0 mm,140.0 years,0,9,1.8
+BENIGN, Prostate ,none,10.0 mm,20.0 years,,1,0.3
+benign, Skin ,BRCA2,40.0 mm,70.0 years,4,,0.5
+malignant, Skin ,BRCA1 ,20.0 mm,80.0 years,6,3,0.9
+malignant, Prostate ,BRCA1 ,20.0 mm,50.0 years,2,4,0
+BENIGN, Lung ,none,40.0 mm,30.0 years,2,3,0.5
+malignant, Breast ,none,10.0 mm,30.0 years,5,3,0.5
+PRE-MALIGNANT, Prostate ,none,20.0 mm,40.0 years,4,5,0.9
+MALIGNANT, Breast ,BRCA2,10.0 mm,30.0 years,1,3,0.8
+malignant, Lung , tp53 ,20.0 mm,50.0 years,1,,1.2
+BENIGN, Skin ,BRCA1 ,10.0 mm,100.0 years,4,8,1.4
+benign, Prostate , tp53 ,20.0 mm,40.0 years,3,3,0.6
+MALIGNANT, Breast ,BRCA1 ,80.0 mm,90.0 years,4,2,0
+benign, Prostate ,none,80.0 mm,30.0 years,4,4,0.7
+malignant, Breast ,BRCA1 ,40.0 mm,30.0 years,2,2,0.3
+BENIGN, Skin ,BRCA1 ,10.0 mm,50.0 years,1,3,0.3
+pre-malignant, Lung ,BRCA2,20.0 mm,40.0 years,3,2,0.3
+BENIGN, Breast , tp53 ,50.0 mm,110.0 years,0,4,0.6
+MALIGNANT, Breast ,none,40.0 mm,30.0 years,5,2,0.6
+benign, Skin ,BRCA2,50.0 mm,20.0 years,,3,0.8
+malignant, Prostate , tp53 ,40.0 mm,120.0 years,2,8,2.6
+BENIGN, Lung ,BRCA2,10.0 mm,90.0 years,4,6,0.8
+BENIGN, Lung ,BRCA1 ,30.0 mm,50.0 years,4,5,0.9
+benign, Lung , tp53 ,10.0 mm,40.0 years,,3,0.4
+MALIGNANT, Breast ,BRCA2,50.0 mm,50.0 years,1,8,1.5
+BENIGN, Breast ,none,20.0 mm,30.0 years,,3,0.1
+benign, Breast ,BRCA1 ,10.0 mm,100.0 years,1,2,0.2
+pre-malignant, Skin ,BRCA1 ,20.0 mm,70.0 years,1,7,1.1
+malignant, Skin ,none,10.0 mm,20.0 years,3,3,0.5
+malignant, Breast ,BRCA2,30.0 mm,110.0 years,4,4,0.6
+pre-malignant, Lung ,BRCA2,20.0 mm,50.0 years,3,4,1.4
+benign, Skin ,BRCA2,80.0 mm,70.0 years,2,6,1.9
+MALIGNANT, Skin ,BRCA2,20.0 mm,40.0 years,2,4,1.4
+MALIGNANT, Breast ,BRCA1 ,10.0 mm,40.0 years,5,3,0.4
+malignant, Prostate ,BRCA1 ,50.0 mm,30.0 years,0,7,2.6
+benign, Prostate ,BRCA1 ,10.0 mm,80.0 years,1,2,0.3
+MALIGNANT, Skin ,BRCA1 ,10.0 mm,70.0 years,5,1,0.2
+malignant, Breast ,BRCA1 ,70.0 mm,50.0 years,3,4,0.5
+BENIGN, Lung ,BRCA2,10.0 mm,80.0 years,6,8,1.1
+MALIGNANT, Lung , tp53 ,20.0 mm,70.0 years,1,3,0.5
+benign, Lung ,BRCA2,30.0 mm,130.0 years,1,10,2.7
+benign, Prostate ,BRCA2,10.0 mm,50.0 years,2,10,2.6
+malignant, Prostate , tp53 ,20.0 mm,40.0 years,3,2,0.3
+benign, Skin , tp53 ,20.0 mm,20.0 years,2,3,1.2
+BENIGN, Breast ,none,10.0 mm,50.0 years,,5,0.9
+benign, Lung ,BRCA1 ,20.0 mm,50.0 years,2,3,0.5
+MALIGNANT, Prostate ,BRCA2,10.0 mm,40.0 years,1,4,0
+BENIGN, Skin , tp53 ,30.0 mm,30.0 years,0,1,0.3
+pre-malignant, Skin ,BRCA2,60.0 mm,60.0 years,4,2,0.2
+benign, Breast , tp53 ,20.0 mm,40.0 years,6,3,0.8
+benign, Lung ,BRCA2,30.0 mm,50.0 years,6,2,0.3
+BENIGN, Prostate , tp53 ,10.0 mm,60.0 years,1,3,0.2
+benign, Skin ,BRCA1 ,40.0 mm,20.0 years,2,3,0.6
+benign, Breast ,BRCA2,20.0 mm,30.0 years,6,5,0.7
+benign, Skin , tp53 ,40.0 mm,40.0 years,,5,0.9
+BENIGN, Breast ,BRCA1 ,10.0 mm,100.0 years,4,2,0.7
+benign, Prostate , tp53 ,50.0 mm,30.0 years,2,,0.1
+pre-malignant, Skin ,none,30.0 mm,60.0 years,,2,0.6
+malignant, Breast , tp53 ,60.0 mm,50.0 years,2,4,0.1
+benign, Skin , tp53 ,10.0 mm,30.0 years,3,6,0.7
+BENIGN, Skin ,BRCA1 ,20.0 mm,50.0 years,5,4,0
+BENIGN, Skin ,none,10.0 mm,40.0 years,4,6,0.9
+benign, Breast ,none,20.0 mm,60.0 years,1,2,0.4
+BENIGN, Breast ,BRCA2,50.0 mm,70.0 years,3,5,0.9
+benign, Breast ,BRCA2,50.0 mm,40.0 years,5,4,0.4
+benign, Prostate ,none,20.0 mm,40.0 years,3,,1.2
+malignant, Breast ,BRCA1 ,10.0 mm,60.0 years,4,15,2.3
+malignant, Skin ,none,10.0 mm,40.0 years,,1,0.3
+benign, Prostate ,none,80.0 mm,30.0 years,1,5,0.8
+benign, Skin ,BRCA2,10.0 mm,50.0 years,3,4,0.7
+MALIGNANT, Prostate ,BRCA1 ,10.0 mm,30.0 years,3,6,1.6
+MALIGNANT, Prostate ,none,20.0 mm,50.0 years,1,1,0.2
+malignant, Prostate ,BRCA2,10.0 mm,30.0 years,,2,0.6
+benign, Lung ,none,30.0 mm,30.0 years,1,9,1.9
+BENIGN, Breast ,BRCA1 ,20.0 mm,40.0 years,1,,2.2
+benign, Breast ,none,30.0 mm,50.0 years,7,4,1.4
+BENIGN, Skin , tp53 ,30.0 mm,30.0 years,2,3,0.2
+malignant, Prostate ,none,40.0 mm,110.0 years,4,6,1.2
+BENIGN, Lung , tp53 ,10.0 mm,40.0 years,1,9,0.6
+malignant, Prostate ,BRCA2,20.0 mm,40.0 years,3,2,0.3
+benign, Lung ,BRCA1 ,10.0 mm,50.0 years,3,2,0.7
+PRE-MALIGNANT, Lung ,none,20.0 mm,60.0 years,3,2,0.6
+BENIGN, Prostate ,BRCA1 ,30.0 mm,40.0 years,1,4,0.8
+BENIGN, Prostate ,BRCA1 ,10.0 mm,90.0 years,5,10,1.8
+BENIGN, Lung ,none,10.0 mm,100.0 years,4,1,0.2
+malignant, Lung ,BRCA1 ,10.0 mm,30.0 years,3,2,0.4
+benign, Breast ,none,50.0 mm,40.0 years,2,2,0.1
+MALIGNANT, Skin ,BRCA2,10.0 mm,30.0 years,1,4,1.1
+MALIGNANT, Skin ,BRCA1 ,20.0 mm,70.0 years,6,3,0.8
+benign, Skin ,BRCA2,10.0 mm,30.0 years,1,7,1.1
+MALIGNANT, Lung ,BRCA2,50.0 mm,40.0 years,6,3,0.8
+pre-malignant, Breast ,BRCA1 ,30.0 mm,50.0 years,4,4,0.9
+benign, Breast ,none,30.0 mm,50.0 years,4,2,0.6
+MALIGNANT, Prostate ,none,30.0 mm,60.0 years,5,4,0.2
+malignant, Prostate , tp53 ,30.0 mm,70.0 years,5,3,0.4
+malignant, Prostate , tp53 ,10.0 mm,40.0 years,2,4,1
+BENIGN, Breast ,BRCA1 ,10.0 mm,70.0 years,3,6,1.9
+malignant, Skin , tp53 ,50.0 mm,60.0 years,2,3,0.6
+BENIGN, Lung ,BRCA1 ,20.0 mm,60.0 years,6,4,0.6
+pre-malignant, Breast , tp53 ,10.0 mm,30.0 years,3,6,0.2
+benign, Breast , tp53 ,30.0 mm,40.0 years,2,8,0.6
+MALIGNANT, Skin ,BRCA2,20.0 mm,40.0 years,3,2,0.7
+benign, Lung ,none,40.0 mm,40.0 years,5,6,1.8
+benign, Skin ,BRCA2,10.0 mm,40.0 years,7,7,0.7
+MALIGNANT, Prostate ,BRCA2,20.0 mm,20.0 years,5,3,0.1
+malignant, Breast ,none,20.0 mm,50.0 years,4,1,0.5
+BENIGN, Prostate ,BRCA1 ,100.0 mm,70.0 years,1,7,1
+MALIGNANT, Skin , tp53 ,30.0 mm,40.0 years,5,1,0.2
+MALIGNANT, Lung ,BRCA1 ,10.0 mm,50.0 years,3,11,0.9
+MALIGNANT, Prostate ,none,30.0 mm,80.0 years,1,11,1.3
+PRE-MALIGNANT, Lung , tp53 ,10.0 mm,40.0 years,0,3,1.1
+malignant, Prostate ,none,20.0 mm,30.0 years,4,6,1
+BENIGN, Lung ,none,40.0 mm,50.0 years,6,2,0.4
+malignant, Breast ,BRCA1 ,20.0 mm,60.0 years,0,2,0.4
+malignant, Prostate ,BRCA2,10.0 mm,40.0 years,7,7,0.7
+benign, Prostate ,BRCA1 ,10.0 mm,30.0 years,2,,0.4
+BENIGN, Lung , tp53 ,20.0 mm,50.0 years,5,2,0.3
+BENIGN, Breast ,none,30.0 mm,100.0 years,2,3,0.8
+BENIGN, Breast ,BRCA2,30.0 mm,30.0 years,1,8,1.1
+MALIGNANT, Skin ,BRCA2,50.0 mm,60.0 years,2,5,1.5
+MALIGNANT, Breast , tp53 ,50.0 mm,60.0 years,1,2,0.4
+BENIGN, Prostate , tp53 ,20.0 mm,80.0 years,7,,0
+benign, Lung ,none,60.0 mm,50.0 years,1,2,0.2
+benign, Lung , tp53 ,10.0 mm,50.0 years,4,3,0.3
+BENIGN, Breast , tp53 ,10.0 mm,50.0 years,3,9,1.8
+benign, Breast ,BRCA2,10.0 mm,40.0 years,3,2,0.5
+malignant, Breast ,BRCA2,70.0 mm,80.0 years,,3,0
+MALIGNANT, Lung ,none,10.0 mm,30.0 years,3,8,1.4
+PRE-MALIGNANT, Breast ,BRCA2,50.0 mm,30.0 years,3,2,0.5
+benign, Breast ,BRCA2,20.0 mm,80.0 years,1,3,0.5
+BENIGN, Skin ,none,10.0 mm,30.0 years,2,1,0.3
+MALIGNANT, Lung ,none,10.0 mm,20.0 years,,3,1
+BENIGN, Breast ,BRCA1 ,20.0 mm,90.0 years,1,1,0.2
+malignant, Prostate ,BRCA2,10.0 mm,30.0 years,,3,0.2
+benign, Breast ,BRCA1 ,30.0 mm,80.0 years,,3,1.1
+malignant, Breast ,BRCA1 ,20.0 mm,40.0 years,5,4,0.5
+benign, Breast , tp53 ,10.0 mm,110.0 years,1,4,0.6
+malignant, Skin ,BRCA2,10.0 mm,50.0 years,1,2,0.4
+malignant, Lung ,none,10.0 mm,40.0 years,3,5,1.3
+MALIGNANT, Breast ,none,10.0 mm,110.0 years,6,1,0.2
+benign, Prostate ,BRCA2,20.0 mm,70.0 years,1,1,0.6
+BENIGN, Lung ,none,30.0 mm,70.0 years,2,2,0.9
+BENIGN, Prostate ,none,30.0 mm,40.0 years,4,2,0.4
+malignant, Skin ,BRCA2,30.0 mm,50.0 years,3,6,1.5
+benign, Breast ,none,10.0 mm,80.0 years,4,2,0.4
+BENIGN, Breast ,BRCA2,20.0 mm,30.0 years,1,2,0.6
+benign, Skin ,none,10.0 mm,50.0 years,5,8,1.7
+malignant, Breast ,none,30.0 mm,50.0 years,,,1.6
+BENIGN, Prostate , tp53 ,40.0 mm,30.0 years,1,5,1.5
+benign, Breast ,none,10.0 mm,60.0 years,1,2,0.5
+BENIGN, Breast ,BRCA1 ,50.0 mm,30.0 years,5,3,0.5
+BENIGN, Prostate ,BRCA1 ,10.0 mm,50.0 years,5,5,0.6
+BENIGN, Breast ,none,30.0 mm,50.0 years,1,2,0.5
+BENIGN, Prostate ,none,30.0 mm,30.0 years,5,,1.4
+MALIGNANT, Skin ,BRCA2,10.0 mm,30.0 years,7,2,0.5
+MALIGNANT, Skin ,none,10.0 mm,50.0 years,6,7,2.4
+benign, Prostate ,BRCA2,10.0 mm,50.0 years,,9,1.1
+BENIGN, Skin , tp53 ,10.0 mm,40.0 years,,3,0.6
+pre-malignant, Lung ,none,30.0 mm,90.0 years,3,6,1.9
+MALIGNANT, Skin ,BRCA2,40.0 mm,20.0 years,5,,0.3
+benign, Breast ,BRCA1 ,10.0 mm,40.0 years,1,6,1.5
+malignant, Prostate ,BRCA1 ,40.0 mm,30.0 years,6,6,0.1
+benign, Skin ,none,20.0 mm,30.0 years,2,3,0.7
+BENIGN, Skin ,BRCA2,30.0 mm,70.0 years,1,6,1.5
+malignant, Prostate ,BRCA2,10.0 mm,70.0 years,8,5,1
+malignant, Lung ,BRCA1 ,10.0 mm,30.0 years,4,2,0.4
+MALIGNANT, Skin ,BRCA2,40.0 mm,40.0 years,2,2,0.5
+BENIGN, Prostate ,none,70.0 mm,80.0 years,1,3,0.5
+MALIGNANT, Breast ,none,10.0 mm,20.0 years,1,1,0.1
+pre-malignant, Breast ,BRCA2,10.0 mm,60.0 years,1,7,2.7
+benign, Skin , tp53 ,40.0 mm,90.0 years,4,5,0.2
+MALIGNANT, Skin , tp53 ,10.0 mm,40.0 years,4,1,0.6
+BENIGN, Breast ,BRCA2,30.0 mm,100.0 years,4,3,0.1
+benign, Skin , tp53 ,20.0 mm,30.0 years,4,3,0
+malignant, Skin ,BRCA1 ,40.0 mm,30.0 years,,2,0.2
+benign, Skin ,BRCA1 ,10.0 mm,70.0 years,5,6,0.8
+benign, Prostate ,none,90.0 mm,90.0 years,2,2,0.2
+MALIGNANT, Skin ,BRCA2,10.0 mm,50.0 years,2,4,1.7
+MALIGNANT, Prostate , tp53 ,10.0 mm,100.0 years,1,3,0.8
+BENIGN, Prostate ,none,60.0 mm,40.0 years,2,2,0.3
+PRE-MALIGNANT, Skin ,BRCA2,30.0 mm,30.0 years,5,6,0.4
+malignant, Lung , tp53 ,30.0 mm,30.0 years,2,6,1.2
+BENIGN, Skin ,BRCA1 ,10.0 mm,40.0 years,2,3,1
+MALIGNANT, Breast , tp53 ,20.0 mm,60.0 years,2,3,1
+BENIGN, Prostate ,BRCA1 ,50.0 mm,40.0 years,6,6,0.9
+BENIGN, Prostate ,BRCA1 ,20.0 mm,30.0 years,2,2,0.4
+benign, Lung ,BRCA1 ,30.0 mm,80.0 years,1,2,0.6
+BENIGN, Breast ,BRCA2,40.0 mm,50.0 years,,6,0.2
+BENIGN, Breast ,BRCA1 ,10.0 mm,40.0 years,6,3,0.6
+malignant, Breast , tp53 ,40.0 mm,50.0 years,3,3,0.6
+MALIGNANT, Skin ,BRCA2,10.0 mm,20.0 years,1,3,0.9
+BENIGN, Breast ,BRCA2,50.0 mm,20.0 years,4,3,1
+BENIGN, Prostate ,BRCA2,30.0 mm,50.0 years,1,5,0.2
+malignant, Breast ,BRCA2,10.0 mm,80.0 years,2,7,1.7
+MALIGNANT, Prostate ,BRCA1 ,10.0 mm,30.0 years,2,,0.4
+benign, Lung ,none,10.0 mm,30.0 years,5,6,0.9
+benign, Prostate ,none,30.0 mm,30.0 years,2,5,0.7
+BENIGN, Skin ,BRCA1 ,10.0 mm,30.0 years,0,10,3.4
+BENIGN, Breast , tp53 ,10.0 mm,40.0 years,2,6,1.3
+benign, Skin ,BRCA1 ,10.0 mm,40.0 years,3,5,1.3
+pre-malignant, Prostate ,BRCA1 ,30.0 mm,30.0 years,2,4,0.3
+benign, Breast ,BRCA1 ,30.0 mm,50.0 years,2,4,0.1
+benign, Lung ,BRCA1 ,70.0 mm,20.0 years,2,8,1.9
+MALIGNANT, Skin ,BRCA2,10.0 mm,60.0 years,2,3,1.1
+MALIGNANT, Skin ,BRCA1 ,10.0 mm,70.0 years,5,1,0.2
+malignant, Lung , tp53 ,30.0 mm,30.0 years,2,5,1.5
+benign, Prostate ,BRCA1 ,10.0 mm,50.0 years,4,5,1.3
+MALIGNANT, Breast ,BRCA1 ,20.0 mm,90.0 years,0,1,0.5
+malignant, Breast ,BRCA2,30.0 mm,110.0 years,4,4,0.6
+BENIGN, Breast ,BRCA2,30.0 mm,40.0 years,1,5,0.2
+benign, Skin ,BRCA2,10.0 mm,60.0 years,3,3,0.7
+BENIGN, Lung ,none,80.0 mm,80.0 years,0,1,0.3
